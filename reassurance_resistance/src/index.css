@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 230 30% 96%;
+    --foreground: 240 20% 20%;
+
+    --card: 240 30% 99%;
+    --card-foreground: 240 20% 20%;
+
+    --popover: 240 30% 99%;
+    --popover-foreground: 240 20% 20%;
+
+    --primary: 245 58% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 40% 94%;
+    --secondary-foreground: 240 20% 30%;
+
+    --muted: 230 25% 92%;
+    --muted-foreground: 230 10% 50%;
+
+    --accent: 270 40% 88%;
+    --accent-foreground: 260 30% 30%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 230 25% 88%;
+    --input: 230 25% 90%;
+    --ring: 245 58% 62%;
+
+    --radius: 1rem;
+
+    /* Custom tokens */
+    --calm-blue: 210 60% 92%;
+    --calm-blue-deep: 220 50% 82%;
+    --lavender: 270 40% 92%;
+    --lavender-deep: 265 45% 78%;
+    --warm-white: 40 30% 98%;
+    --soft-purple: 260 40% 70%;
+    --gentle-green: 160 35% 85%;
+    --gentle-green-deep: 160 40% 55%;
+    --breath-blue: 200 70% 65%;
+    --selected-glow: 245 58% 62%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Nunito', sans-serif;
+  }
+}
+
+@layer components {
+  .gradient-bg {
+    background: linear-gradient(
+      180deg,
+      hsl(var(--warm-white)) 0%,
+      hsl(var(--calm-blue)) 40%,
+      hsl(var(--lavender)) 100%
+    );
+  }
+
+  .pill-card {
+    @apply rounded-2xl border border-border bg-card px-5 py-4 transition-all duration-200 cursor-pointer;
+  }
+
+  .pill-card-selected {
+    @apply bg-primary/10 border-primary ring-2 ring-primary/30 shadow-md;
+  }
+
+  .bottom-button {
+    @apply w-full rounded-full py-4 text-base font-semibold;
+  }
+
+  .screen-container {
+    @apply flex flex-col min-h-screen max-w-[375px] mx-auto px-6 py-8 gradient-bg;
+  }
+
+  .screen-title {
+    @apply text-xl font-bold text-foreground text-center;
+  }
+
+  .screen-text {
+    @apply text-sm text-muted-foreground text-center leading-relaxed;
+  }
+
+  .progress-dot {
+    @apply w-2 h-2 rounded-full transition-all duration-300;
+  }
+
+  .progress-dot-active {
+    @apply bg-primary w-6;
+  }
+
+  .progress-dot-inactive {
+    @apply bg-muted-foreground/30;
+  }
+
+  .breath-circle {
+    @apply rounded-full flex items-center justify-center;
+    background: radial-gradient(circle, hsl(var(--breath-blue) / 0.3), hsl(var(--lavender-deep) / 0.2));
+    box-shadow: 0 0 40px hsl(var(--breath-blue) / 0.2);
+  }
+
+  .timer-circle {
+    @apply rounded-full flex items-center justify-center;
+    background: radial-gradient(circle, hsl(var(--lavender) / 0.6), hsl(var(--calm-blue) / 0.3));
+  }
+
+  .summary-card {
+    @apply rounded-xl bg-card/80 backdrop-blur-sm px-4 py-3 border border-border/50;
+  }
+
+  .emoji-option {
+    @apply text-3xl transition-all duration-200 cursor-pointer hover:scale-110;
+  }
+
+  .emoji-option-selected {
+    @apply text-4xl scale-125;
+  }
+}
+
+@layer utilities {
+  @keyframes breathe-in {
+    0% { transform: scale(0.6); opacity: 0.5; }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  @keyframes breathe-out {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(0.6); opacity: 0.5; }
+  }
+
+  @keyframes pulse-soft {
+    0%, 100% { box-shadow: 0 0 20px hsl(var(--breath-blue) / 0.2); }
+    50% { box-shadow: 0 0 40px hsl(var(--breath-blue) / 0.4); }
+  }
+
+  @keyframes timer-pulse {
+    0%, 100% { box-shadow: 0 0 20px hsl(var(--lavender-deep) / 0.2); }
+    50% { box-shadow: 0 0 40px hsl(var(--lavender-deep) / 0.4); }
+  }
+
+  .animate-breathe-in {
+    animation: breathe-in 4s ease-in-out forwards;
+  }
+
+  .animate-breathe-out {
+    animation: breathe-out 4s ease-in-out forwards;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 2s ease-in-out infinite;
+  }
+
+  .animate-timer-pulse {
+    animation: timer-pulse 2s ease-in-out infinite;
+  }
+}

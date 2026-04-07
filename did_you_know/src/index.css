@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 254 30% 95%;
+    --foreground: 260 50% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 260 50% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 50% 25%;
+
+    --primary: 262 38% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 258 100% 95%;
+    --secondary-foreground: 262 38% 55%;
+
+    --muted: 256 50% 92%;
+    --muted-foreground: 258 25% 55%;
+
+    --accent: 258 100% 97%;
+    --accent-foreground: 260 50% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 256 45% 90%;
+    --input: 256 45% 90%;
+    --ring: 262 38% 55%;
+
+    --radius: 0.875rem;
+
+    --hint: 262 30% 67%;
+    --accent-border: 256 55% 83%;
+    --light-fill: 258 100% 95%;
+    --soft-fill: 260 100% 97%;
+    --deep-purple: 264 45% 50%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 254 30% 95%;
+    --foreground: 260 50% 25%;
+    --card: 0 0% 100%;
+    --card-foreground: 260 50% 25%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 260 50% 25%;
+    --primary: 262 38% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 258 100% 95%;
+    --secondary-foreground: 262 38% 55%;
+    --muted: 256 50% 92%;
+    --muted-foreground: 258 25% 55%;
+    --accent: 258 100% 97%;
+    --accent-foreground: 260 50% 25%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 256 45% 90%;
+    --input: 256 45% 90%;
+    --ring: 262 38% 55%;
+    --hint: 262 30% 67%;
+    --accent-border: 256 55% 83%;
+    --light-fill: 258 100% 95%;
+    --soft-fill: 260 100% 97%;
+    --deep-purple: 264 45% 50%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

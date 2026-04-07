@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap');
+
+@layer base {
+  :root {
+    --background: 34 33% 96%;
+    --foreground: 0 0% 20%;
+
+    --card: 34 33% 96%;
+    --card-foreground: 0 0% 20%;
+
+    --popover: 34 33% 96%;
+    --popover-foreground: 0 0% 20%;
+
+    --primary: 181 25% 41%;
+    --primary-foreground: 34 33% 96%;
+
+    --secondary: 0 0% 82%;
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 30 15% 92%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 181 25% 41%;
+    --accent-foreground: 34 33% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 82%;
+    --input: 0 0% 82%;
+    --ring: 181 25% 41%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    /* Custom tokens */
+    --font-heading: 'Lora', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --stone: 0 0% 82%;
+    --paper: 34 33% 96%;
+    --charcoal: 0 0% 20%;
+    --teal: 181 25% 41%;
+  }
+
+  .dark {
+    --background: 0 0% 10%;
+    --foreground: 34 33% 96%;
+    --card: 0 0% 10%;
+    --card-foreground: 34 33% 96%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 34 33% 96%;
+    --primary: 181 25% 50%;
+    --primary-foreground: 0 0% 10%;
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 34 33% 96%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 181 25% 50%;
+    --accent-foreground: 0 0% 10%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 181 25% 50%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  
+
+  body {
+    
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Signature animation: highlight "Gradually" */
+@keyframes teal-fill {
+  from {
+    background-size: 0% 100%;
+  }
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+.highlight-gradually {
+  background: linear-gradient(
+    to right,
+    hsl(var(--teal) / 0.2) 100%,
+    transparent 100%
+  );
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: 0% 100%;
+  padding: 0 0.15em;
+  border-radius: 2px;
+}
+
+.highlight-gradually.animate {
+  animation: teal-fill 1.5s ease-out forwards;
+}

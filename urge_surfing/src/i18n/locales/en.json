@@ -1,0 +1,50 @@
+{
+  "app_title": "Urge Surf Companion",
+  "screen1": {
+    "label": "URGE SURFING",
+    "title": "You don't have to pull",
+    "body1": "That familiar pulling feeling is here. You don't have to fight it, and you don't have to give in. There's a third way — ride it out.",
+    "body2": "Every pulling urge builds, peaks, and fades on its own — just like a wave. It feels urgent right now, but it won't stay this intense. Let's watch it pass together.",
+    "begin_button": "Let's Begin",
+    "back_aria": "Go back",
+    "history_aria": "View history"
+  },
+  "screen2": {
+    "step": "2 OF 4",
+    "title": "Find the pull",
+    "body": "Where do you feel it — scalp, brows, lashes? Is it tingly, itchy, tight? Just notice it. Don't feed it.",
+    "location_scalp": "Scalp",
+    "location_eyebrows": "Eyebrows",
+    "location_eyelashes": "Eyelashes",
+    "sensation_label": "Describe the sensation...",
+    "sensation_placeholder": "e.g. tingly, itchy, tight…",
+    "next_button": "I've Found It"
+  },
+  "screen3": {
+    "step": "3 OF 4",
+    "title": "Watch it rise… and fall",
+    "body": "The urge is peaking now. The tingle, the pull, the need to just do it — this is the loudest it gets. Stay here. Keep breathing. Your fingers might want to move — just notice that without following it.",
+    "breathe_label": "Breathe with the wave",
+    "footer": "You are not the urge. You're the one watching it."
+  },
+  "screen4": {
+    "step": "4 OF 4",
+    "title": "You rode the wave",
+    "body": "The pull is easing now. You didn't fight it. You didn't give in. You just stayed — and that was enough.",
+    "reflection_label": "Did the urge shift at all? What helped you stay?",
+    "footer": "The more you practice, the smaller the waves get.",
+    "surf_again_button": "Surf Again",
+    "done_button": "I'm Done"
+  },
+  "screen5": {
+    "header_label": "WAVE LOG",
+    "sessions_count": "{{count}} sessions",
+    "title": "Your history",
+    "empty_message": "You haven't surfed any waves yet.\nYour sessions will appear here.",
+    "completed": "completed",
+    "partial": "partial"
+  },
+  "language_switcher": {
+    "label": "Language"
+  }
+}

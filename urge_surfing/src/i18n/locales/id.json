@@ -1,0 +1,50 @@
+{
+  "app_title": "Teman Selancar yang Mendesak",
+  "screen1": {
+    "label": "MENDESAK BERSELANCAR",
+    "title": "Anda tidak perlu menarik",
+    "body1": "Perasaan tertarik yang sudah familiar itu kembali hadir. Anda tidak perlu melawannya, dan Anda tidak perlu menyerah. Ada cara ketiga — hadapi saja.",
+    "body2": "Setiap dorongan yang muncul akan tumbuh, mencapai puncaknya, dan memudar dengan sendirinya — seperti gelombang. Saat ini terasa mendesak, tetapi intensitasnya tidak akan bertahan lama. Mari kita saksikan bersama bagaimana semuanya berlalu.",
+    "begin_button": "Mari kita mulai",
+    "back_aria": "Kembali",
+    "history_aria": "Lihat riwayat"
+  },
+  "screen2": {
+    "step": "2 DARI 4",
+    "title": "Temukan daya tariknya",
+    "body": "Di mana Anda merasakannya — kulit kepala, alis, bulu mata? Apakah terasa kesemutan, gatal, atau kencang? Perhatikan saja. Jangan dipedulikan.",
+    "location_scalp": "Mencatut",
+    "location_eyebrows": "Alis",
+    "location_eyelashes": "Bulu mata",
+    "sensation_label": "Jelaskan sensasinya...",
+    "sensation_placeholder": "misalnya, kesemutan, gatal, kencang…",
+    "next_button": "Aku sudah menemukannya"
+  },
+  "screen3": {
+    "step": "3 DARI 4",
+    "title": "Saksikanlah ia naik… dan turun",
+    "body": "Dorongan itu sedang memuncak sekarang. Sensasi geli, tarikan, kebutuhan untuk melakukannya—ini adalah saat terkuatnya. Tetap di sini. Terus bernapas. Jari-jari Anda mungkin ingin bergerak—perhatikan saja tanpa mengikutinya.",
+    "breathe_label": "Bernapaslah bersama gelombang.",
+    "footer": "Bukan kamu yang menjadi dorongan itu. Kamu yang mengamatinya."
+  },
+  "screen4": {
+    "step": "4 DARI 4",
+    "title": "Kamu menunggangi ombak.",
+    "body": "Tarikan itu kini mereda. Kau tidak melawannya. Kau tidak menyerah. Kau hanya bertahan—dan itu sudah cukup.",
+    "reflection_label": "Apakah dorongan itu berubah sama sekali? Apa yang membantu Anda bertahan?",
+    "footer": "Semakin sering Anda berlatih, gelombangnya akan semakin kecil.",
+    "surf_again_button": "Berselancar Lagi",
+    "done_button": "Aku sudah selesai"
+  },
+  "screen5": {
+    "header_label": "LOG GELOMBANG",
+    "sessions_count": "{{count}} sesi",
+    "title": "Riwayat Anda",
+    "empty_message": "Anda belum berselancar di ombak mana pun.\nSesi Anda akan muncul di sini.",
+    "completed": "selesai",
+    "partial": "sebagian"
+  },
+  "language_switcher": {
+    "label": "Bahasa"
+  }
+}

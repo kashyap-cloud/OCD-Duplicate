@@ -1,0 +1,50 @@
+{
+  "app_title": "Compagnon de surf Urge",
+  "screen1": {
+    "label": "SURFAGE À L'URGENCE",
+    "title": "Vous n'avez pas besoin de tirer",
+    "body1": "Cette sensation familière d'attraction est là. Inutile de lutter, inutile de céder. Il existe une troisième voie : laissez passer l'orage.",
+    "body2": "Chaque envie de tirer monte, atteint son apogée, puis s'estompe d'elle-même, comme une vague. Elle est pressante en ce moment, mais elle ne durera pas aussi longtemps. Laissons-la passer ensemble.",
+    "begin_button": "Commençons",
+    "back_aria": "Retour",
+    "history_aria": "Consulter l'historique"
+  },
+  "screen2": {
+    "step": "2 SUR 4",
+    "title": "Trouvez le point d'attraction",
+    "body": "Où le ressentez-vous ? Au niveau du cuir chevelu, des sourcils, des cils ? Est-ce que ça picote, ça démange, ça tire ? Observez-le simplement. N’y prêtez pas attention.",
+    "location_scalp": "Cuir chevelu",
+    "location_eyebrows": "Sourcils",
+    "location_eyelashes": "cils",
+    "sensation_label": "Décrivez la sensation...",
+    "sensation_placeholder": "Par exemple, picotements, démangeaisons, sensation de tiraillement…",
+    "next_button": "Je l'ai trouvé"
+  },
+  "screen3": {
+    "step": "3 SUR 4",
+    "title": "Regardez-le monter… et descendre",
+    "body": "L'envie est à son comble. Ce picotement, cette attirance, ce besoin irrépressible de passer à l'acte… c'est à ce moment précis qu'elle se fait la plus forte. Restez ici. Respirez profondément. Vos doigts auront peut-être envie de bouger ; observez-le simplement sans y céder.",
+    "breathe_label": "Respirez au rythme de la vague",
+    "footer": "Vous n'êtes pas l'envie. Vous êtes celui qui la contemple."
+  },
+  "screen4": {
+    "step": "4 SUR 4",
+    "title": "Tu as surfé sur la vague",
+    "body": "L'attraction s'atténue maintenant. Tu n'as pas résisté. Tu n'as pas cédé. Tu es simplement resté·e — et c'était suffisant.",
+    "reflection_label": "L'envie a-t-elle évolué ? Qu'est-ce qui vous a aidé à rester ?",
+    "footer": "Plus vous pratiquez, plus les vagues deviennent petites.",
+    "surf_again_button": "Surfer à nouveau",
+    "done_button": "J'ai fini"
+  },
+  "screen5": {
+    "header_label": "Journal des vagues",
+    "sessions_count": "{{count}} sessions",
+    "title": "Votre histoire",
+    "empty_message": "Vous n'avez pas encore surfé.\n\nVos sessions apparaîtront ici.",
+    "completed": "complété",
+    "partial": "partiel"
+  },
+  "language_switcher": {
+    "label": "Langue"
+  }
+}

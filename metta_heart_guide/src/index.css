@@ -1,0 +1,214 @@
+/* Mantracare-inspired Loving-Kindness Meditation Design System */
+
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+@layer base {
+  :root {
+    /* MantraCare / TherapyMantra palette */
+    --background: 0 0% 100%;
+    --foreground: 210 20% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 20% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 20% 18%;
+
+    /* Primary - MantraCare teal-green */
+    --primary: 171 100% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Light teal tint */
+    --secondary: 171 40% 95%;
+    --secondary-foreground: 171 60% 25%;
+
+    /* Muted - Soft neutral */
+    --muted: 210 10% 96%;
+    --muted-foreground: 210 10% 45%;
+
+    /* Accent - MantraCare orange */
+    --accent: 24 95% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Calm - Soft teal for mantras */
+    --calm: 171 30% 95%;
+    --calm-foreground: 171 50% 30%;
+
+    /* Warmth - Golden amber */
+    --warmth: 38 90% 55%;
+    --warmth-foreground: 38 80% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 15% 90%;
+    --input: 210 15% 90%;
+    --ring: 171 100% 38%;
+
+    --radius: 0.75rem;
+
+    /* Custom gradients and shadows */
+    --gradient-calm: linear-gradient(135deg, hsl(171 100% 38% / 0.08), hsl(171 40% 95%));
+    --gradient-warmth: linear-gradient(180deg, hsl(0 0% 100%), hsl(171 20% 97%));
+    --gradient-hero: linear-gradient(180deg, hsl(171 30% 97%), hsl(0 0% 100%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(171 15% 98%));
+    
+    --shadow-soft: 0 4px 24px -6px hsl(210 15% 50% / 0.1);
+    --shadow-glow: 0 0 30px hsl(171 100% 38% / 0.15);
+    --shadow-warmth: 0 8px 32px -8px hsl(24 60% 50% / 0.2);
+
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 210 20% 18%;
+    --sidebar-primary: 171 100% 38%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 171 40% 95%;
+    --sidebar-accent-foreground: 171 60% 25%;
+    --sidebar-border: 210 15% 90%;
+    --sidebar-ring: 171 100% 38%;
+  }
+
+  .dark {
+    --background: 210 20% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 210 18% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 210 18% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 171 80% 45%;
+    --primary-foreground: 210 20% 8%;
+
+    --secondary: 210 15% 16%;
+    --secondary-foreground: 171 50% 70%;
+
+    --muted: 210 15% 16%;
+    --muted-foreground: 210 10% 60%;
+
+    --accent: 24 80% 55%;
+    --accent-foreground: 210 20% 8%;
+
+    --calm: 171 20% 16%;
+    --calm-foreground: 171 40% 75%;
+
+    --warmth: 38 70% 50%;
+    --warmth-foreground: 38 80% 95%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 210 15% 20%;
+    --input: 210 15% 20%;
+    --ring: 171 80% 45%;
+
+    --gradient-calm: linear-gradient(135deg, hsl(171 80% 45% / 0.1), hsl(210 18% 12%));
+    --gradient-warmth: linear-gradient(180deg, hsl(210 20% 8%), hsl(210 15% 10%));
+    --gradient-hero: linear-gradient(180deg, hsl(210 20% 10%), hsl(210 20% 8%));
+    --gradient-card: linear-gradient(145deg, hsl(210 18% 14%), hsl(210 18% 12%));
+
+    --sidebar-background: 210 18% 10%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 171 80% 45%;
+    --sidebar-primary-foreground: 210 20% 8%;
+    --sidebar-accent: 210 15% 16%;
+    --sidebar-accent-foreground: 171 50% 70%;
+    --sidebar-border: 210 15% 20%;
+    --sidebar-ring: 171 80% 45%;
+  }
+}
+
+@layer base {
+  
+
+  body {
+    antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Libre Baskerville', serif;
+  }
+}
+
+@layer components {
+  .gradient-calm {
+    background: var(--gradient-calm);
+  }
+
+  .gradient-warmth {
+    background: var(--gradient-warmth);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .shadow-warmth {
+    box-shadow: var(--shadow-warmth);
+  }
+
+  .text-gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-gentle {
+    animation: pulse-gentle 4s ease-in-out infinite;
+  }
+
+  .animate-breathe {
+    animation: breathe 8s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes pulse-gentle {
+    0%, 100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.8;
+      transform: scale(1.02);
+    }
+  }
+
+  @keyframes breathe {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.9;
+    }
+    50% {
+      transform: scale(1.05);
+      opacity: 1;
+    }
+  }
+}

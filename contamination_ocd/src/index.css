@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 33% 98%;
+    --foreground: 215 24% 24%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 24% 24%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 24% 24%;
+
+    --primary: 213 55% 78%;
+    --primary-foreground: 215 24% 24%;
+
+    --secondary: 260 35% 85%;
+    --secondary-foreground: 215 24% 24%;
+
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 16% 50%;
+
+    --accent: 155 38% 80%;
+    --accent-foreground: 215 24% 24%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 213 40% 90%;
+    --input: 213 40% 90%;
+    --ring: 213 55% 78%;
+
+    --radius: 1rem;
+
+    --gradient-bg: linear-gradient(180deg, hsl(213, 55%, 92%) 0%, hsl(260, 35%, 93%) 100%);
+    --card-shadow: 0 2px 12px 0 hsl(213 55% 78% / 0.12);
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    @apply bg-background text-foreground;
+  }
+}

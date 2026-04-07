@@ -1,0 +1,50 @@
+{
+  "app_title": "Urge Surf Companion",
+  "screen1": {
+    "label": "ĐỘNG LỰC LƯỚT SÓNG",
+    "title": "Bạn không cần phải kéo",
+    "body1": "Cảm giác thôi thúc quen thuộc ấy lại xuất hiện. Bạn không cần phải chống lại nó, và cũng không cần phải khuất phục. Có một cách thứ ba – hãy để nó trôi qua.",
+    "body2": "Mỗi thôi thúc đều tự hình thành, đạt đỉnh điểm rồi tự lắng xuống – giống như một con sóng. Hiện tại nó có vẻ rất cấp bách, nhưng sẽ không duy trì cường độ này mãi. Hãy cùng nhau chứng kiến nó qua đi.",
+    "begin_button": "Chúng ta hãy bắt đầu",
+    "back_aria": "Quay lại",
+    "history_aria": "Xem lịch sử"
+  },
+  "screen2": {
+    "step": "2 TRONG 4",
+    "title": "Tìm lực kéo",
+    "body": "Bạn cảm thấy nó ở đâu — da đầu, lông mày, lông mi? Có phải là cảm giác tê, ngứa, căng? Chỉ cần chú ý đến nó. Đừng để ý đến nó.",
+    "location_scalp": "Da đầu",
+    "location_eyebrows": "Lông mày",
+    "location_eyelashes": "Lông mi",
+    "sensation_label": "Hãy mô tả cảm giác đó...",
+    "sensation_placeholder": "Ví dụ: cảm giác tê tê, ngứa ngáy, căng tức…",
+    "next_button": "Tôi đã tìm thấy nó rồi"
+  },
+  "screen3": {
+    "step": "3 TRONG 4",
+    "title": "Hãy xem nó trồi lên… rồi lại chìm xuống.",
+    "body": "Cảm giác thôi thúc đang lên đến đỉnh điểm. Cảm giác tê tê, sự lôi kéo, nhu cầu phải làm ngay lập tức – đây là lúc nó mạnh mẽ nhất. Hãy giữ nguyên tư thế này. Tiếp tục thở. Ngón tay bạn có thể muốn cử động – chỉ cần nhận biết điều đó mà không làm theo.",
+    "breathe_label": "Hít thở cùng nhịp sóng",
+    "footer": "Bạn không phải là ham muốn. Bạn chỉ là người quan sát nó."
+  },
+  "screen4": {
+    "step": "4 TRONG 4",
+    "title": "Bạn đã cưỡi sóng",
+    "body": "Sức hút ấy giờ đã dịu bớt. Bạn không chống lại nó. Bạn không khuất phục. Bạn chỉ ở lại — và thế là đủ.",
+    "reflection_label": "Cảm hứng đó có thay đổi chút nào không? Điều gì đã giúp bạn ở lại?",
+    "footer": "Càng luyện tập nhiều, sóng càng nhỏ dần.",
+    "surf_again_button": "Lướt sóng trở lại",
+    "done_button": "Tôi xong rồi"
+  },
+  "screen5": {
+    "header_label": "NHẬT KÝ SÓNG",
+    "sessions_count": "{{count}} phiên",
+    "title": "Lịch sử của bạn",
+    "empty_message": "Bạn chưa lướt sóng lần nào.\n\nCác phiên lướt sóng của bạn sẽ được hiển thị ở đây.",
+    "completed": "hoàn thành",
+    "partial": "một phần"
+  },
+  "language_switcher": {
+    "label": "Ngôn ngữ"
+  }
+}

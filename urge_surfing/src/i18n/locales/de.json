@@ -1,0 +1,50 @@
+{
+  "app_title": "Urge Surf Companion",
+  "screen1": {
+    "label": "URGE SURFING",
+    "title": "Du musst nicht ziehen",
+    "body1": "Dieses vertraute Ziehen ist wieder da. Du musst nicht dagegen ankämpfen, und du musst auch nicht nachgeben. Es gibt einen dritten Weg – es einfach aushalten.",
+    "body2": "Jeder Drang baut sich auf, erreicht seinen Höhepunkt und ebbt von selbst ab – wie eine Welle. Im Moment fühlt es sich drängend an, aber diese Intensität wird nicht anhalten. Lass uns gemeinsam beobachten, wie es vorübergeht.",
+    "begin_button": "Los geht's!",
+    "back_aria": "Geh zurück",
+    "history_aria": "Verlauf anzeigen"
+  },
+  "screen2": {
+    "step": "2 von 4",
+    "title": "Finde den Sog",
+    "body": "Wo spürst du es – auf der Kopfhaut, den Augenbrauen, den Wimpern? Kribbelt es, juckt es, fühlt es sich gespannt an? Nimm es einfach wahr. Vermeide es.",
+    "location_scalp": "Kopfhaut",
+    "location_eyebrows": "Augenbrauen",
+    "location_eyelashes": "Wimpern",
+    "sensation_label": "Beschreiben Sie das Gefühl...",
+    "sensation_placeholder": "z.B. kribbelnd, juckend, eng…",
+    "next_button": "Ich habe es gefunden"
+  },
+  "screen3": {
+    "step": "3 von 4",
+    "title": "Beobachte seinen Aufstieg… und Fall.",
+    "body": "Der Drang ist jetzt am stärksten. Das Kribbeln, das Drängen, das Bedürfnis, es einfach zu tun – jetzt ist er am lautesten. Bleib so. Atme ruhig weiter. Deine Finger wollen sich vielleicht bewegen – nimm es einfach wahr, ohne dem Drang nachzugeben.",
+    "breathe_label": "Atme mit der Welle",
+    "footer": "Du bist nicht der Drang. Du bist derjenige, der ihn beobachtet."
+  },
+  "screen4": {
+    "step": "4 von 4",
+    "title": "Du hast die Welle geritten.",
+    "body": "Der Sog lässt jetzt nach. Du hast dich nicht dagegen gewehrt. Du hast nicht nachgegeben. Du bist einfach geblieben – und das war genug.",
+    "reflection_label": "Hat sich der Drang in irgendeiner Weise verändert? Was hat Ihnen geholfen, dabei zu bleiben?",
+    "footer": "Je mehr man übt, desto kleiner werden die Wellen.",
+    "surf_again_button": "Surfen Sie wieder",
+    "done_button": "Ich bin fertig"
+  },
+  "screen5": {
+    "header_label": "Wellenprotokoll",
+    "sessions_count": "{{count}} Sitzungen",
+    "title": "Ihre Geschichte",
+    "empty_message": "Du bist noch keine Wellen gesurft.\nDeine Sessions werden hier angezeigt.",
+    "completed": "vollendet",
+    "partial": "teilweise"
+  },
+  "language_switcher": {
+    "label": "Sprache"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "app_title": "Kasama sa Pag-surf sa Urge",
+  "screen1": {
+    "label": "HINIKAP ANG PAG-SURF",
+    "title": "Hindi mo kailangang hilahin",
+    "body1": "Narito na ang pamilyar na pakiramdam ng paghila. Hindi mo kailangang labanan ito, at hindi mo kailangang sumuko. May ikatlong paraan — harapin ito.",
+    "body2": "Bawat pagnanasang humihila ay lumalakas, sumisidhi, at kumukupas nang kusa — parang alon. Parang apurahan ito ngayon, pero hindi ito mananatiling ganito katindi. Sama-sama nating panoorin itong lumipas.",
+    "begin_button": "Simulan Natin",
+    "back_aria": "Bumalik",
+    "history_aria": "Tingnan ang kasaysayan"
+  },
+  "screen2": {
+    "step": "2 SA 4",
+    "title": "Hanapin ang hatak",
+    "body": "Saan mo ito nararamdaman — anit, kilay, pilikmata? Ito ba ay makati, naninigas, o naninigas? Pansinin mo lang. Huwag mong pakainin.",
+    "location_scalp": "Anit",
+    "location_eyebrows": "Mga kilay",
+    "location_eyelashes": "Mga pilikmata",
+    "sensation_label": "Ilarawan ang sensasyon...",
+    "sensation_placeholder": "hal. makati, makati, masikip...",
+    "next_button": "Natagpuan Ko Na Ito"
+  },
+  "screen3": {
+    "step": "3 SA 4",
+    "title": "Panoorin itong tumaas... at bumaba",
+    "body": "Tumitindi na ang pagnanasa ngayon. Ang kilig, ang paghila, ang pangangailangang gawin na lang ito — ito na ang pinakamalakas na nararamdaman. Manatili ka rito. Patuloy na huminga. Maaaring gusto mong gumalaw ng mga daliri mo — pansinin mo lang iyon nang hindi mo sinusundan.",
+    "breathe_label": "Huminga kasabay ng alon",
+    "footer": "Hindi ikaw ang may gusto. Ikaw ang nagmamasid."
+  },
+  "screen4": {
+    "step": "4 SA 4",
+    "title": "Sumakay ka sa alon",
+    "body": "Humupa na ang hila mo. Hindi mo ito nilabanan. Hindi ka sumuko. Nanatili ka lang — at sapat na iyon.",
+    "reflection_label": "Nagbago ba ang iyong pagnanasa? Ano ang nakatulong sa iyo na manatili?",
+    "footer": "Habang mas nagsasanay ka, mas lumiliit ang mga alon.",
+    "surf_again_button": "Mag-surf Muli",
+    "done_button": "Tapos na ako"
+  },
+  "screen5": {
+    "header_label": "LOG NG ALUMBOT",
+    "sessions_count": "{{count}} na sesyon",
+    "title": "Ang iyong kasaysayan",
+    "empty_message": "Hindi ka pa nakakapag-surf sa kahit anong wave.\nLalabas dito ang iyong mga sesyon.",
+    "completed": "natapos",
+    "partial": "bahagyang"
+  },
+  "language_switcher": {
+    "label": "Wika"
+  }
+}

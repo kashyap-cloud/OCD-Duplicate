@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500&display=swap');
+
+@layer base {
+  :root {
+    --background: 140 12% 10%;
+    --foreground: 90 10% 81%;
+    --card: 140 10% 13%;
+    --card-foreground: 90 10% 81%;
+    --popover: 140 10% 13%;
+    --popover-foreground: 90 10% 81%;
+    --primary: 110 10% 56%;
+    --primary-foreground: 140 12% 10%;
+    --secondary: 140 8% 18%;
+    --secondary-foreground: 90 10% 81%;
+    --muted: 140 8% 16%;
+    --muted-foreground: 100 6% 55%;
+    --accent: 110 10% 56%;
+    --accent-foreground: 140 12% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 140 8% 22%;
+    --input: 140 8% 20%;
+    --ring: 110 10% 56%;
+    --radius: 0.5rem;
+
+    --sidebar-background: 140 12% 10%;
+    --sidebar-foreground: 90 10% 81%;
+    --sidebar-primary: 110 10% 56%;
+    --sidebar-primary-foreground: 140 12% 10%;
+    --sidebar-accent: 140 8% 18%;
+    --sidebar-accent-foreground: 90 10% 81%;
+    --sidebar-border: 140 8% 22%;
+    --sidebar-ring: 110 10% 56%;
+
+    /* Custom tokens */
+    --section-header: 30 60% 30%;
+    --section-header-foreground: 40 30% 90%;
+    --thought-text: 0 0% 100%;
+    --leaf-accent: 110 10% 56%;
+    --note-bullet: 30 60% 35%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
+}
+
+@keyframes fade-downstream {
+  from { opacity: 1; }
+  to { opacity: 0.3; }
+}
+
+.animate-fade-downstream {
+  animation: fade-downstream 5s ease-out forwards;
+}

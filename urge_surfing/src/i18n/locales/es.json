@@ -1,0 +1,50 @@
+{
+  "app_title": "Compañero de surf Urge",
+  "screen1": {
+    "label": "SURF DE URGENCIA",
+    "title": "No tienes que tirar",
+    "body1": "Esa sensación familiar de atracción está aquí. No tienes que luchar contra ella, ni tampoco rendirte. Hay una tercera opción: dejar que pase.",
+    "body2": "Cada impulso se intensifica, alcanza su punto máximo y se desvanece por sí solo, como una ola. Ahora mismo se siente urgente, pero no durará así. Dejémoslo pasar juntos.",
+    "begin_button": "Comencemos",
+    "back_aria": "Volver",
+    "history_aria": "Ver historial"
+  },
+  "screen2": {
+    "step": "2 DE 4",
+    "title": "Encuentra el tirón",
+    "body": "¿Dónde lo sientes? ¿En el cuero cabelludo, las cejas, las pestañas? ¿Es una sensación de hormigueo, picazón o tirantez? Simplemente obsérvalo. No le des importancia.",
+    "location_scalp": "Cuero cabelludo",
+    "location_eyebrows": "cejas",
+    "location_eyelashes": "pestañas",
+    "sensation_label": "Describe la sensación...",
+    "sensation_placeholder": "p. ej. hormigueo, picazón, opresión…",
+    "next_button": "¡Lo he encontrado!"
+  },
+  "screen3": {
+    "step": "3 DE 4",
+    "title": "Observa cómo sube... y baja.",
+    "body": "El impulso está en su punto máximo. El cosquilleo, la atracción, la necesidad imperiosa de hacerlo: es la sensación más fuerte que se experimenta. Quédate aquí. Sigue respirando. Puede que tus dedos quieran moverse; simplemente obsérvalo sin dejarte llevar.",
+    "breathe_label": "Respira con la ola",
+    "footer": "Tú no eres el impulso. Tú eres quien lo observa."
+  },
+  "screen4": {
+    "step": "4 DE 4",
+    "title": "Cabalgaste la ola",
+    "body": "La atracción está disminuyendo. No te resististe. No cediste. Simplemente te quedaste, y eso fue suficiente.",
+    "reflection_label": "¿Cambió en algo el impulso? ¿Qué te ayudó a quedarte?",
+    "footer": "Cuanto más practiques, más pequeñas serán las olas.",
+    "surf_again_button": "Surfea de nuevo",
+    "done_button": "He terminado"
+  },
+  "screen5": {
+    "header_label": "REGISTRO DE OLAS",
+    "sessions_count": "{{count}} sesiones",
+    "title": "Tu historia",
+    "empty_message": "Todavía no has surfeado ninguna ola.\n\nTus sesiones aparecerán aquí.",
+    "completed": "terminado",
+    "partial": "parcial"
+  },
+  "language_switcher": {
+    "label": "Idioma"
+  }
+}

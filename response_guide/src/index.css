@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 245 60% 97%;
+    --foreground: 252 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 252 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 252 30% 15%;
+
+    --primary: 245 55% 67%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 245 85% 96%;
+    --secondary-foreground: 254 40% 25%;
+
+    --muted: 247 20% 96%;
+    --muted-foreground: 250 18% 47%;
+
+    --accent: 245 85% 96%;
+    --accent-foreground: 254 40% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 248 65% 88%;
+    --input: 248 65% 88%;
+    --ring: 245 55% 67%;
+
+    --radius: 0.875rem;
+
+    /* App-specific tokens */
+    --hint: 250 65% 80%;
+    --deep-accent: 254 40% 25%;
+    --label: 254 48% 50%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  @keyframes screen-enter {
+    0% {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes breathe {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.7;
+    }
+    50% {
+      transform: scale(1.12);
+      opacity: 1;
+    }
+  }
+  .animate-screen-enter {
+    animation: screen-enter 0.6s ease-in-out both;
+  }
+  .animate-breathe {
+    animation: breathe 4s ease-in-out infinite;
+  }
+
+  /* Illustration animations */
+  @keyframes clench {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(0.96); }
+  }
+  @keyframes pressure-wave {
+    0% { r: 18; opacity: 0.15; }
+    50% { r: 24; opacity: 0; }
+    100% { r: 18; opacity: 0.15; }
+  }
+  @keyframes press-down {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(3px); }
+  }
+  @keyframes press-glow {
+    0%, 100% { opacity: 0.1; }
+    50% { opacity: 0.5; }
+  }
+  @keyframes tuck-in {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(2px); }
+  }
+  @keyframes tuck-in-reverse {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(-2px); }
+  }
+  @keyframes thumb-wiggle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-1.5px); }
+  }
+  @keyframes ball-squeeze {
+    0%, 100% { rx: 26; ry: 26; }
+    50% { rx: 28; ry: 24; }
+  }
+  @keyframes squeeze {
+    0%, 100% { transform: scaleX(1); }
+    50% { transform: scaleX(0.96); }
+  }
+  @keyframes squeeze-lines {
+    0%, 100% { opacity: 0; transform: translateX(0); }
+    50% { opacity: 1; transform: translateX(2px); }
+  }
+  @keyframes fingertips-left {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(2px); }
+  }
+  @keyframes fingertips-right {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(-2px); }
+  }
+  @keyframes touch-glow {
+    0%, 100% { r: 5; opacity: 0.3; }
+    50% { r: 8; opacity: 0.7; }
+  }
+  @keyframes pen-settle {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(-1deg); }
+  }
+  @keyframes gentle-hold {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(1px); }
+  }
+
+  .animate-clench { animation: clench 3s ease-in-out infinite; }
+  .animate-pressure-wave { animation: pressure-wave 3s ease-in-out infinite; }
+  .animate-pressure-wave-delay { animation: pressure-wave 3s ease-in-out 1.5s infinite; }
+  .animate-press-down-left { animation: press-down 3s ease-in-out infinite; }
+  .animate-press-down-right { animation: press-down 3s ease-in-out 0.3s infinite; }
+  .animate-press-glow { animation: press-glow 3s ease-in-out infinite; }
+  .animate-tuck-left { animation: tuck-in 4s ease-in-out infinite; }
+  .animate-tuck-right { animation: tuck-in-reverse 4s ease-in-out infinite; }
+  .animate-thumb-wiggle { animation: thumb-wiggle 2.5s ease-in-out infinite; }
+  .animate-thumb-wiggle-delay { animation: thumb-wiggle 2.5s ease-in-out 1.2s infinite; }
+  .animate-ball-squeeze { animation: ball-squeeze 2.5s ease-in-out infinite; }
+  .animate-squeeze { animation: squeeze 2.5s ease-in-out infinite; }
+  .animate-squeeze-lines { animation: squeeze-lines 2.5s ease-in-out infinite; }
+  .animate-fingertips-left { animation: fingertips-left 3s ease-in-out infinite; }
+  .animate-fingertips-right { animation: fingertips-right 3s ease-in-out infinite; }
+  .animate-touch-glow { animation: touch-glow 2s ease-in-out infinite; }
+  .animate-pen-settle { animation: pen-settle 4s ease-in-out infinite; }
+  .animate-gentle-hold { animation: gentle-hold 3s ease-in-out infinite; }
+}

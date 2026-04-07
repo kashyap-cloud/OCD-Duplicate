@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 207 30% 25%;
+    --card: 0 0% 100%;
+    --card-foreground: 207 30% 25%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 207 30% 25%;
+    --primary: 207 35% 47%;
+    --primary-foreground: 40 33% 96%;
+    --secondary: 40 33% 96%;
+    --secondary-foreground: 207 30% 25%;
+    --muted: 200 30% 94%;
+    --muted-foreground: 40 5% 59%;
+    --accent: 14 68% 63%;
+    --accent-foreground: 40 33% 96%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 200 25% 82%;
+    --input: 200 25% 82%;
+    --ring: 207 35% 47%;
+    --radius: 1rem;
+
+    --surface-blue: 207 35% 47%;
+    --surface-light: 40 33% 96%;
+    --accent-coral: 14 68% 63%;
+    --accent-peach: 19 100% 88%;
+    --card-blue-deep: 207 42% 39%;
+    --card-light: 205 47% 95%;
+    --text-blue-primary: 40 33% 96%;
+    --text-blue-secondary: 200 62% 87%;
+    --text-light-primary: 207 42% 39%;
+    --text-light-secondary: 40 5% 59%;
+    --text-blue-muted: 200 30% 68%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .section-label {
+    @apply text-xs font-semibold uppercase;
+    letter-spacing: 2px;
+  }
+  .accent-line {
+    @apply w-9 h-0.5 mx-auto;
+  }
+}
+
+@keyframes screenFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

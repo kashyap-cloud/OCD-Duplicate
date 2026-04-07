@@ -1,0 +1,50 @@
+{
+  "app_title": "Urge Surf Companion",
+  "screen1": {
+    "label": "SURF DI URGE",
+    "title": "Non devi tirare",
+    "body1": "Quella familiare sensazione di attrazione è qui. Non devi combatterla, e non devi cedere. C'è una terza via: assecondarla.",
+    "body2": "Ogni impulso irrefrenabile cresce, raggiunge il suo apice e svanisce da solo, proprio come un'onda. Ora lo sento urgente, ma non durerà così a lungo. Guardiamolo passare insieme.",
+    "begin_button": "Iniziamo",
+    "back_aria": "Torna indietro",
+    "history_aria": "Visualizza la cronologia"
+  },
+  "screen2": {
+    "step": "2 DI 4",
+    "title": "Trova la trazione",
+    "body": "Dove lo senti? Sul cuoio capelluto, sulle sopracciglia, sulle ciglia? È una sensazione di formicolio, prurito, tensione? Limitati a notarla. Non alimentarla.",
+    "location_scalp": "Cuoio capelluto",
+    "location_eyebrows": "Sopracciglia",
+    "location_eyelashes": "ciglia",
+    "sensation_label": "Descrivi la sensazione...",
+    "sensation_placeholder": "ad esempio formicolio, prurito, tensione…",
+    "next_button": "L'ho trovato"
+  },
+  "screen3": {
+    "step": "3 DI 4",
+    "title": "Guardalo salire... e scendere",
+    "body": "L'impulso sta raggiungendo il culmine. Il formicolio, la spinta, il bisogno di farlo e basta: questo è il momento in cui si fa più forte. Resta qui. Continua a respirare. Le tue dita potrebbero voler muoversi: prendine atto senza assecondare l'impulso.",
+    "breathe_label": "Respira con l'onda",
+    "footer": "Tu non sei l'impulso. Sei tu che lo osservi."
+  },
+  "screen4": {
+    "step": "4 SU 4",
+    "title": "Hai cavalcato l'onda",
+    "body": "L'attrazione si sta allentando. Non hai resistito. Non hai ceduto. Sei semplicemente rimasto, e questo è bastato.",
+    "reflection_label": "Il desiderio è cambiato in qualche modo? Cosa ti ha aiutato a resistere?",
+    "footer": "Più ti eserciti, più le onde diventano piccole.",
+    "surf_again_button": "Surf Again",
+    "done_button": "Ho finito"
+  },
+  "screen5": {
+    "header_label": "REGISTRO DELLE ONDE",
+    "sessions_count": "{{count}} sessioni",
+    "title": "La tua storia",
+    "empty_message": "Non hai ancora surfato nessuna onda.\nLe tue sessioni appariranno qui.",
+    "completed": "completato",
+    "partial": "parziale"
+  },
+  "language_switcher": {
+    "label": "Lingua"
+  }
+}

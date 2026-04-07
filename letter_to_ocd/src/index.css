@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 43 25% 92%;
+    --foreground: 40 35% 14%;
+
+    --card: 45 38% 95%;
+    --card-foreground: 40 35% 14%;
+    --card-border: 38 22% 73%;
+
+    --popover: 45 38% 95%;
+    --popover-foreground: 40 35% 14%;
+
+    --primary: 97 24% 29%;
+    --primary-foreground: 43 38% 90%;
+
+    --secondary: 80 25% 85%;
+    --secondary-foreground: 97 24% 29%;
+
+    --muted: 38 15% 80%;
+    --muted-foreground: 38 12% 47%;
+
+    --accent: 90 27% 46%;
+    --accent-foreground: 43 38% 90%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 38 22% 73%;
+    --input: 38 22% 73%;
+    --ring: 97 24% 29%;
+
+    --radius: 0.5rem;
+
+    --earthy-green: 90 25% 83%;
+    --earthy-green-border: 90 18% 75%;
+    --earthy-warm: 38 25% 88%;
+    --earthy-warm-border: 38 18% 78%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'DM Sans', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .font-sans {
+    font-family: var(--font-sans);
+  }
+  .lined-paper {
+    background-color: #f5f2e8;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent,
+      transparent 29px,
+      #d8e0c8 29px,
+      #d8e0c8 30px
+    );
+  }
+  .screen-transition {
+    animation: screenFade 600ms ease-in-out;
+  }
+}
+
+@keyframes screenFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

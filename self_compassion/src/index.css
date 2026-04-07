@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 144 50% 97%;
+    --foreground: 152 35% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 152 35% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 152 35% 18%;
+
+    --primary: 150 40% 59%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 150 52% 90%;
+    --secondary-foreground: 152 40% 40%;
+
+    --muted: 150 40% 95%;
+    --muted-foreground: 152 25% 52%;
+
+    --accent: 150 52% 90%;
+    --accent-foreground: 152 35% 18%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 150 38% 83%;
+    --input: 150 38% 83%;
+    --ring: 150 40% 59%;
+
+    --radius: 0.875rem;
+
+    --hint: 150 30% 73%;
+    --success: 152 40% 40%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 152 35% 8%;
+    --foreground: 150 40% 95%;
+    --card: 152 35% 12%;
+    --card-foreground: 150 40% 95%;
+    --popover: 152 35% 12%;
+    --popover-foreground: 150 40% 95%;
+    --primary: 150 40% 59%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 152 30% 20%;
+    --secondary-foreground: 150 40% 90%;
+    --muted: 152 30% 17%;
+    --muted-foreground: 150 25% 60%;
+    --accent: 152 30% 20%;
+    --accent-foreground: 150 40% 90%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 152 30% 25%;
+    --input: 152 30% 25%;
+    --ring: 150 40% 59%;
+    --hint: 150 30% 50%;
+    --success: 152 40% 50%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer utilities {
+  .screen-transition-enter {
+    animation: screenFadeIn 600ms ease-in-out forwards;
+  }
+
+  @keyframes screenFadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes heartbeat {
+    0%, 100% {
+      transform: scale(0.88);
+    }
+    50% {
+      transform: scale(1.08);
+    }
+  }
+
+  .animate-heartbeat {
+    animation: heartbeat 4s ease-in-out infinite;
+  }
+}

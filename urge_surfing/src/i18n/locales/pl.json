@@ -1,0 +1,50 @@
+{
+  "app_title": "Urge Surf Companion",
+  "screen1": {
+    "label": "POTRZEBA SURFOWANIA",
+    "title": "Nie musisz ciągnąć",
+    "body1": "To znajome uczucie napięcia jest już obecne. Nie musisz z nim walczyć ani się poddawać. Jest trzeci sposób – przeczekać to.",
+    "body2": "Każda potrzeba narasta, osiąga szczyt i zanika sama z siebie – niczym fala. Teraz wydaje się pilna, ale nie będzie już tak silna. Poczekajmy, aż minie razem.",
+    "begin_button": "Zacznijmy",
+    "back_aria": "Wracać",
+    "history_aria": "Wyświetl historię"
+  },
+  "screen2": {
+    "step": "2 z 4",
+    "title": "Znajdź przyciąganie",
+    "body": "Gdzie to czujesz – na skórze głowy, brwiach, rzęsach? Czy to mrowi, swędzi, napina? Po prostu to zauważ. Nie karm tego.",
+    "location_scalp": "Oskalpować",
+    "location_eyebrows": "Brwi",
+    "location_eyelashes": "Rzęsy",
+    "sensation_label": "Opisz to uczucie...",
+    "sensation_placeholder": "np. mrowienie, swędzenie, napięcie…",
+    "next_button": "Znalazłem to"
+  },
+  "screen3": {
+    "step": "3 z 4",
+    "title": "Zobacz jak rośnie… i upada",
+    "body": "Pragnienie sięga zenitu. Mrowienie, ciągnięcie, potrzeba, żeby po prostu to zrobić – to jest najgłośniejsze. Zostań tutaj. Oddychaj. Twoje palce mogą chcieć się poruszyć – po prostu to zauważ, ale nie podążaj za tym.",
+    "breathe_label": "Oddychaj falą",
+    "footer": "Nie jesteś pragnieniem. To Ty je obserwujesz."
+  },
+  "screen4": {
+    "step": "4 z 4",
+    "title": "Jechałeś na fali",
+    "body": "Przyciąganie słabnie. Nie walczyłeś. Nie poddałeś się. Po prostu zostałeś – i to wystarczyło.",
+    "reflection_label": "Czy ta potrzeba w ogóle się zmieniła? Co pomogło ci zostać?",
+    "footer": "Im więcej ćwiczysz, tym fale stają się mniejsze.",
+    "surf_again_button": "Surfuj ponownie",
+    "done_button": "Skończyłem"
+  },
+  "screen5": {
+    "header_label": "DZIENNIK FAL",
+    "sessions_count": "{{count}} sesji",
+    "title": "Twoja historia",
+    "empty_message": "Nie surfowałeś jeszcze na żadnej fali.\nTwoje sesje pojawią się tutaj.",
+    "completed": "zakończony",
+    "partial": "częściowy"
+  },
+  "language_switcher": {
+    "label": "Język"
+  }
+}

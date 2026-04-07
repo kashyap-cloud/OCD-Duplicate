@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 33% 95%;
+    --foreground: 27 45% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 27 45% 16%;
+    --card-border: 34 30% 85%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 27 45% 16%;
+
+    --primary: 27 40% 39%;
+    --primary-foreground: 36 33% 95%;
+
+    --secondary: 34 30% 90%;
+    --secondary-foreground: 27 45% 16%;
+
+    --muted: 34 30% 90%;
+    --muted-foreground: 30 30% 49%;
+
+    --accent: 34 35% 88%;
+    --accent-foreground: 27 50% 24%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 34 30% 85%;
+    --input: 34 30% 85%;
+    --ring: 27 40% 39%;
+
+    --radius: 0.75rem;
+
+    --warm-gold: 33 40% 56%;
+    --dark-brown: 27 45% 16%;
+    --medium-brown: 30 30% 49%;
+    --light-tan: 34 35% 88%;
+    --chip-border: 34 30% 78%;
+    --chip-selected-bg: 34 35% 88%;
+    --chip-selected-border: 33 30% 64%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'Lora', serif;
+  }
+  .font-body {
+    font-family: 'DM Sans', sans-serif;
+  }
+  .screen-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: hsl(var(--warm-gold));
+    font-weight: 400;
+  }
+}

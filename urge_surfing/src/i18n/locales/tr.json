@@ -1,0 +1,50 @@
+{
+  "app_title": "Urge Surf Arkadaşı",
+  "screen1": {
+    "label": "SÖRF YAPMA İSTEĞİ",
+    "title": "Çekmenize gerek yok.",
+    "body1": "O tanıdık çekim hissi burada. Buna karşı koymak zorunda değilsiniz, pes etmek zorunda da değilsiniz. Üçüncü bir yol var: Sabretmek.",
+    "body2": "Her çekim gücü, tıpkı bir dalga gibi, kendi kendine oluşur, zirveye ulaşır ve söner. Şu an çok acil gibi geliyor, ama bu yoğunluk uzun sürmeyecek. Gelin birlikte geçip gitmesini izleyelim.",
+    "begin_button": "Başlayalım",
+    "back_aria": "Geri gitmek",
+    "history_aria": "Geçmişi görüntüle"
+  },
+  "screen2": {
+    "step": "4'te 2",
+    "title": "Çekme kuvvetini bulun",
+    "body": "Nerede hissediyorsunuz - kafa derisinde, kaşlarda, kirpiklerde? Karıncalanma, kaşıntı, gerginlik mi? Sadece fark edin. Beslemeyin.",
+    "location_scalp": "Kafa derisi",
+    "location_eyebrows": "Kaşlar",
+    "location_eyelashes": "Kirpikler",
+    "sensation_label": "Hissettiğiniz duyguyu tarif edin...",
+    "sensation_placeholder": "Örneğin, karıncalanma, kaşıntı, gerginlik...",
+    "next_button": "Onu buldum!"
+  },
+  "screen3": {
+    "step": "4'te 3",
+    "title": "Yükselişini ve düşüşünü izleyin…",
+    "body": "Şu an dürtü doruk noktasına ulaşıyor. Karıncalanma, çekim, sadece yapma ihtiyacı – işte bu, en yüksek seviyede hissedilen duygu. Burada kalın. Nefes almaya devam edin. Parmaklarınız hareket etmek isteyebilir – sadece bunu fark edin, peşinden gitmeyin.",
+    "breathe_label": "Dalgayla birlikte nefes al",
+    "footer": "Sen dürtü değilsin. Sen onu izleyen kişisin."
+  },
+  "screen4": {
+    "step": "4/4",
+    "title": "Dalgaların üzerinde ilerledin.",
+    "body": "Şimdi o çekim gücü azalıyor. Direnmedin. Pes etmedin. Sadece kaldın ve bu yeterliydi.",
+    "reflection_label": "İsteklerinizde bir değişiklik oldu mu? Kalmanıza ne yardımcı oldu?",
+    "footer": "Pratik yaptıkça dalgalar küçülür.",
+    "surf_again_button": "Tekrar Sörf Yap",
+    "done_button": "Bitirdim"
+  },
+  "screen5": {
+    "header_label": "DALGA KÜTÜĞÜ",
+    "sessions_count": "{{count}} oturum",
+    "title": "Sizin geçmişiniz",
+    "empty_message": "Henüz hiç dalga sörfü yapmadınız.\nSeanslarınız burada görünecektir.",
+    "completed": "tamamlanmış",
+    "partial": "kısmi"
+  },
+  "language_switcher": {
+    "label": "Dil"
+  }
+}

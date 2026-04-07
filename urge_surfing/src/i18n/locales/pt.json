@@ -1,0 +1,50 @@
+{
+  "app_title": "Companheiro de Surf Urge",
+  "screen1": {
+    "label": "DESEJO DE SURFAR",
+    "title": "Você não precisa puxar",
+    "body1": "Aquela sensação familiar de atração está de volta. Você não precisa lutar contra ela, nem ceder. Existe uma terceira via: deixe passar.",
+    "body2": "Cada impulso de puxar surge, atinge o pico e desaparece por si só — como uma onda. Parece urgente agora, mas não vai durar tanto tempo. Vamos observar juntos como isso vai passar.",
+    "begin_button": "Vamos começar",
+    "back_aria": "Volte",
+    "history_aria": "Ver histórico"
+  },
+  "screen2": {
+    "step": "2 DE 4",
+    "title": "Encontre a força motriz",
+    "body": "Onde você sente isso — couro cabeludo, sobrancelhas, cílios? Está formigando, coçando, repuxando? Apenas observe. Não alimente.",
+    "location_scalp": "Couro cabeludo",
+    "location_eyebrows": "Sobrancelhas",
+    "location_eyelashes": "Pestanas",
+    "sensation_label": "Descreva a sensação...",
+    "sensation_placeholder": "Por exemplo: formigamento, coceira, sensação de aperto…",
+    "next_button": "Eu encontrei!"
+  },
+  "screen3": {
+    "step": "3 DE 4",
+    "title": "Observe-o subir… e descer.",
+    "body": "A vontade está no auge agora. O formigamento, a atração, a necessidade de simplesmente fazer — este é o momento em que ela se torna mais intensa. Permaneça aqui. Continue respirando. Seus dedos podem querer se mover — apenas observe isso sem ceder ao impulso.",
+    "breathe_label": "Respire com a onda",
+    "footer": "Você não é o impulso. Você é quem está observando."
+  },
+  "screen4": {
+    "step": "4 DE 4",
+    "title": "Você surfou na onda",
+    "body": "A atração está diminuindo agora. Você não lutou contra ela. Você não cedeu. Você simplesmente permaneceu — e isso foi o suficiente.",
+    "reflection_label": "A vontade mudou de alguma forma? O que te ajudou a ficar?",
+    "footer": "Quanto mais você pratica, menores ficam as ondas.",
+    "surf_again_button": "Surfe novamente",
+    "done_button": "Terminei"
+  },
+  "screen5": {
+    "header_label": "REGISTRO DE ONDAS",
+    "sessions_count": "{{count}} sessões",
+    "title": "Seu histórico",
+    "empty_message": "Você ainda não surfou nenhuma onda.\nSuas sessões aparecerão aqui.",
+    "completed": "concluído",
+    "partial": "parcial"
+  },
+  "language_switcher": {
+    "label": "Linguagem"
+  }
+}

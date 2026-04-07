@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Serif+Display:ital@0;1&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 264 48% 21%;
+    --card: 264 100% 98%;
+    --card-foreground: 264 48% 21%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 264 48% 21%;
+    --primary: 271 32% 47%;
+    --primary-foreground: 270 100% 97%;
+    --secondary: 270 100% 95%;
+    --secondary-foreground: 271 32% 47%;
+    --muted: 270 60% 97%;
+    --muted-foreground: 268 18% 55%;
+    --accent: 270 100% 95%;
+    --accent-foreground: 271 32% 47%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 268 40% 90%;
+    --input: 268 40% 92%;
+    --ring: 271 32% 47%;
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --outer-bg: 264 100% 98%;
+    --pink-bg: 330 100% 95%;
+    --pink-border: 330 60% 87%;
+    --pink-text: 330 55% 30%;
+    --purple-pill-bg: 270 100% 95%;
+    --purple-pill-border: 268 60% 85%;
+    --purple-pill-text: 268 60% 30%;
+    --progress-active: 270 40% 78%;
+    --progress-done: 271 30% 62%;
+    --tag-bg: 268 100% 95%;
+    --tag-border: 268 40% 88%;
+    --reflection-bg: 268 100% 97%;
+    --reflection-border: 268 40% 78%;
+    --complete-bg: 145 60% 94%;
+    --complete-text: 145 55% 25%;
+    --complete-border: 145 40% 72%;
+    --incomplete-bg: 40 100% 94%;
+    --incomplete-text: 40 55% 24%;
+    --incomplete-border: 40 50% 76%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'DM Sans', sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'DM Serif Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: 'DM Serif Display', serif;
+  }
+  .font-body {
+    font-family: 'DM Sans', sans-serif;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes shimmer {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes pulse-scale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

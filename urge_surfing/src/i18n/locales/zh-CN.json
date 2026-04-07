@@ -1,0 +1,50 @@
+{
+  "app_title": "Urge Surf Companion",
+  "screen1": {
+    "label": "冲浪",
+    "title": "你不必拉",
+    "body1": "那种熟悉的拉扯感又来了。你不必抗拒它，也不必屈服。还有第三种选择——顺其自然。",
+    "body2": "每一种冲动都会自行积聚、达到顶峰，然后消退——就像海浪一样。此刻它感觉很强烈，但这种强度不会一直持续下去。让我们一起看着它过去吧。",
+    "begin_button": "让我们开始吧",
+    "back_aria": "回去",
+    "history_aria": "查看历史记录"
+  },
+  "screen2": {
+    "step": "2/4",
+    "title": "找到拉力",
+    "body": "你感觉哪里不对劲——头皮、眉毛、睫毛？是刺痛、发痒还是紧绷？注意感受，不要去理会。",
+    "location_scalp": "头皮",
+    "location_eyebrows": "眉毛",
+    "location_eyelashes": "睫毛",
+    "sensation_label": "描述一下这种感觉……",
+    "sensation_placeholder": "例如：刺痛、发痒、紧绷……",
+    "next_button": "我找到了"
+  },
+  "screen3": {
+    "step": "3/4",
+    "title": "看着它崛起……然后陨落",
+    "body": "欲望现在达到了顶峰。那种酥麻感、那种拉扯感、那种想要立刻行动的冲动——现在最为强烈。保持这个姿势。继续呼吸。你的手指或许会想要动——只需觉察到这一点，不要跟随它。",
+    "breathe_label": "随波逐流",
+    "footer": "你不是欲望本身，你是旁观者。"
+  },
+  "screen4": {
+    "step": "4/4",
+    "title": "你乘风破浪",
+    "body": "现在那种拉力正在减弱。你没有反抗，也没有屈服，你只是留了下来——这就足够了。",
+    "reflection_label": "那种冲动有丝毫减弱吗？是什么让你坚持了下来？",
+    "footer": "练习越多，波浪就越小。",
+    "surf_again_button": "再次冲浪",
+    "done_button": "我受够了"
+  },
+  "screen5": {
+    "header_label": "波形日志",
+    "sessions_count": "{{count}} 会话",
+    "title": "你的历史",
+    "empty_message": "你还没有冲浪过。\n\n你的冲浪记录将显示在这里。",
+    "completed": "完全的",
+    "partial": "部分的"
+  },
+  "language_switcher": {
+    "label": "语言"
+  }
+}

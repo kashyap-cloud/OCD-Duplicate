@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=DM+Sans:wght@400;500&display=swap');
+
+@layer base {
+  :root {
+    --background: 40 23% 96%;
+    --foreground: 160 5% 24%;
+
+    --card: 45 33% 98%;
+    --card-foreground: 160 5% 24%;
+
+    --popover: 45 33% 98%;
+    --popover-foreground: 160 5% 24%;
+
+    --primary: 14 58% 62%;
+    --primary-foreground: 40 23% 96%;
+
+    --secondary: 40 18% 90%;
+    --secondary-foreground: 160 5% 24%;
+
+    --muted: 40 18% 90%;
+    --muted-foreground: 160 5% 40%;
+
+    --accent: 14 58% 62%;
+    --accent-foreground: 40 23% 96%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 40 15% 88%;
+    --input: 40 15% 88%;
+    --ring: 14 58% 62%;
+
+    --radius: 1.5rem;
+
+    --shadow-card: 0 10px 40px -10px rgba(84, 73, 61, 0.08);
+    --shadow-card-hover: 0 16px 50px -10px rgba(84, 73, 61, 0.12);
+
+    --font-display: 'Fraunces', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+}
+
+@layer base {
+  
+
+  body {
+    
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
